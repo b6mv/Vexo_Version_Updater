@@ -58,21 +58,6 @@ turn off).
 - The setup also installs [PawnIO](https://pawnio.eu/), the driver LibreHardwareMonitor uses for CPU
   temperatures and mainboard sensors, if it isn't there yet.
 
-## Updates
-
-The app checks `releases/latest/download/update.json` from this repo 15 seconds after start and every
-6 hours after that. A release contains two files:
-
-| File | |
-| --- | --- |
-| `VEXO-App-Setup-<version>.exe` | the installer |
-| `update.json` | version, release notes, SHA-256 of the installer, ECDSA P-256 signature |
-
-An update is only installed if the signature matches the key built into the app, the hash of the
-downloaded installer matches, and the version is newer than the installed one. A swapped installer or
-an edited `update.json` gets rejected. The app and the background service both check this
-independently.
-
 ## Known limitations
 
 - The installer isn't code-signed yet, so SmartScreen warns on first run
