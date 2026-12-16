@@ -1,4 +1,4 @@
-# VEXO App
+# VEXO Software
 
 A hardware monitor and gaming companion for Windows. It shows what your PC is doing (load,
 temperatures, clocks, fans, power draw, FPS), lets you control your fans, and tells you why a game
