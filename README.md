@@ -11,7 +11,7 @@ turn off).
 **[Download the latest version](https://github.com/b6mv/Vexo_Version_Updater/releases/latest)**: grab
 `VEXO-App-Setup-<version>.exe` from the release and run it. After that the app updates itself.
 
-> The UI is currently German and English only.
+> The UI is available in English and German. Switch it under Settings → Language.
 
 ![Dashboard](screenshots/dashboard.png)
 
