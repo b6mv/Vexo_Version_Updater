@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "news-in-app",
+      "date": "2026-12-17",
+      "title": { "de": "News direkt in der App", "en": "News right in the app" },
+      "body": {
+        "de": "Ab Version 0.8.0 findest du hier alle Updates und Neuigkeiten von uns.",
+        "en": "From version 0.8.0 on, you find all updates and news from us right here."
+      }
+    }
+  ]
+}
